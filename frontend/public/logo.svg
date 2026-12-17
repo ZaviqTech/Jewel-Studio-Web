@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 48" width="100%" height="100%" fill="none" role="img" aria-labelledby="zaviqLogoTitle zaviqLogoDesc">
+  <title id="zaviqLogoTitle">ZavIQ Technologies Logo</title>
+  <desc id="zaviqLogoDesc">Official logo of ZavIQ Technologies - Custom Solutions Built to Solve Business Problems</desc>
+  
+  <style>
+    .brand-title {
+      font-family: 'Segoe UI', 'Product Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      fill: #0f172a;
+    }
+    @media (prefers-color-scheme: dark) {
+      .brand-title {
+        fill: #ffffff;
+      }
+    }
+  </style>
+
+  <!-- Left: Clean Geometric "Z" Symbol (Google/Microsoft Style) -->
+  <g transform="translate(6, 7)">
+    <!-- Top Horizontal Beam (Royal Blue) -->
+    <rect x="0" y="0" width="34" height="8" rx="2.5" fill="#2563eb" />
+    
+    <!-- Precision Dynamic Diagonal (Luminous Sky Blue) -->
+    <polygon points="34,8 21.5,8 0,26 12.5,26" fill="#38bdf8" />
+    
+    <!-- Bottom Horizontal Beam (Deep Indigo) -->
+    <rect x="0" y="26" width="34" height="8" rx="2.5" fill="#4f46e5" />
+  </g>
+
+  <!-- Right: Clean Corporate Wordmark "ZavIQ Technologies" -->
+  <text x="52" y="33" class="brand-title">ZavIQ <tspan fill="#2563eb">Technologies</tspan></text>
+</svg>
