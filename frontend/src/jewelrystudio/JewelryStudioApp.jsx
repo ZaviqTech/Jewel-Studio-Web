@@ -61,7 +61,7 @@ function StudioShell() {
                 href={authUrl}
                 className="w-full py-2.5 px-4 rounded-xl bg-zinc-950 hover:bg-[#2563eb] text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors"
               >
-                <span>Back to ZavIQ Products</span>
+                <span>Go to ZavIQ Products</span>
               </a>
               <button
                 type="button"
