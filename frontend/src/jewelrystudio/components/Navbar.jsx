@@ -1,6 +1,6 @@
 'use client';
 import React from 'react';
-import { Gem, LayoutDashboard, Sparkles, Images, LogOut } from 'lucide-react';
+import { Gem, LayoutDashboard, Sparkles, Images } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 const NAV_ITEMS = [
@@ -10,7 +10,7 @@ const NAV_ITEMS = [
 ];
 
 export default function Navbar({ activePage, onNavigate }) {
-  const { user, signOut } = useAuth();
+  const { user } = useAuth();
   const displayName = user?.user_metadata?.full_name || user?.email || 'Account';
 
   return (
@@ -49,19 +49,11 @@ export default function Navbar({ activePage, onNavigate }) {
           })}
         </nav>
 
-        {/* User & Sign Out */}
+        {/* User */}
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           <span className="hidden md:inline text-xs font-medium text-slate-600 truncate max-w-[160px]">
             {displayName}
           </span>
-          <button
-            onClick={signOut}
-            className="text-xs font-semibold text-slate-600 hover:text-red-600 flex items-center gap-1 px-2 sm:px-2.5 py-1.5 rounded-lg hover:bg-red-50 transition-colors"
-            title="Sign Out"
-          >
-            <LogOut className="w-3.5 h-3.5" />
-            <span className="hidden sm:inline">Sign Out</span>
-          </button>
         </div>
       </div>
     </header>
